@@ -34,14 +34,14 @@ Se deben añadir los metodos set() necesarios para poder modificar los atributos
 * Se deben añadir los metodos set() necesarios para poder modificar los atributos de la clase.
 * Se debe añadir el metodo multiply() que devuelve el producto de dos fracciones.
 
-Aclaración: siendo f1 y f2 dos instancias de la clase Fraction: f1.multiply(f2) devuelva f1xf2, en un nuevo objeto de la clase Fraction.
+**Aclaración**: siendo f1 y f2 dos instancias de la clase Fraction: f1.multiply(f2) devuelva f1xf2, en un nuevo objeto de la clase Fraction.
 
-No es necesario reducir la fracción resultante. Los atributos de la clase no deben verse modificados por la operación.
+*No es necesario reducir la fracción resultante. Los atributos de la clase no deben verse modificados por la operación.*
 
 * Se debe añadir el metodo divide() que devuelve el cociente de dos fracciones.
-Aclaración: siendo f1 y f2 dos instancias de la clase Fraction:: f1.divide(f2) devuelva f1/f2, , en un nuevo objeto de la clase Fraction.
+**Aclaración**: siendo f1 y f2 dos instancias de la clase Fraction:: f1.divide(f2) devuelva f1/f2, , en un nuevo objeto de la clase Fraction.
 
-No es necesario reducir la fracción resultante. Los atributos de la clase no deben verse modificados por la operación.
+*No es necesario reducir la fracción resultante. Los atributos de la clase no deben verse modificados por la operación.*
 
 ## Release 1.0
 Una vez finalizados e integrados los desarrollos, se liberará la realease-1.0 con todas las funcionalidades descritas.
